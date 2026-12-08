@@ -132,3 +132,10 @@ dmypy.json
 .DS_Store
 dags
 .vscode/settings.json
+
+# Local-only AI agent config (cedar bundle) - never team-shared
+/cedar/
+
+# Separate private repo - financial app, never team-shared
+/larder/
+/baried-portal/
